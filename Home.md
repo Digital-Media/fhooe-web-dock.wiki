@@ -11,7 +11,7 @@ Click the "bug" icon in the menu and scroll down to the button "Reset to factory
 
 ## Installing Docker on M1 MAC
 
-Which Images work on several CPU architectures and a work around you can find [here](https://collabnix.com/choosing-the-right-docker-image-for-your-apple-m1-pro/#:~:text=You%20can%20even%20now%20run,the%20Intel%20version%20for%20you)
+Which images work on several CPU architectures and a work around you can find [here](https://collabnix.com/choosing-the-right-docker-image-for-your-apple-m1-pro/#:~:text=You%20can%20even%20now%20run,the%20Intel%20version%20for%20you)
 
 ## JetBrains Window does not show up on main screen
 

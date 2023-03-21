@@ -28,7 +28,7 @@ docker inspect webapp | Select-String compose
 ```
 ### Result
                 
-`"com.docker.compose.config-hash":
+"com.docker.compose.config-hash":
 "e7c3ea4457b997850be746ba3c7384f44f445ca64c10bdd36118e5e9bf3882d8",
                 "com.docker.compose.container-number": "1",
                 "com.docker.compose.depends_on": "",
@@ -40,4 +40,4 @@ docker inspect webapp | Select-String compose
 "C:\\Users\\p20137\\Docker\\fhooe-web-dock\\docker-compose.yml",
                ** "com.docker.compose.project.working_dir": "C:\\Users\\p20137\\Docker\\fhooe-web-dock", **
                 "com.docker.compose.service": "php-apache",
-                "com.docker.compose.version": "2.15.1",`
+                "com.docker.compose.version": "2.15.1",

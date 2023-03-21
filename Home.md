@@ -38,6 +38,6 @@ docker inspect webapp | Select-String compose
                 "com.docker.compose.project": "fhooe-web-dock",
                 "com.docker.compose.project.config_files":
 "C:\\Users\\p20137\\Docker\\fhooe-web-dock\\docker-compose.yml",
-               ** "com.docker.compose.project.working_dir": "C:\\Users\\p20137\\Docker\\fhooe-web-dock", **
+               **"com.docker.compose.project.working_dir": "C:\\Users\\p20137\\Docker\\fhooe-web-dock",**
                 "com.docker.compose.service": "php-apache",
                 "com.docker.compose.version": "2.15.1",

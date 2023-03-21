@@ -23,12 +23,13 @@ If you use more then one screen, Jetbrains sometimes does not switch back to the
 
 ## Get the path of a docker-compose.yml for an running container
 ### Powershell
+in example container name is webapp 
 ``` script
 docker inspect webapp | Select-String compose
 ```
 ### Linux
 ``` script
-docker inspect <container_id> | grep compose
+docker inspect <container_name> | grep compose
 ```
 
 ### Result

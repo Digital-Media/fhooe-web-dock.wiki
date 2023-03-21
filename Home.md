@@ -26,6 +26,11 @@ If you use more then one screen, Jetbrains sometimes does not switch back to the
 ``` script
 docker inspect webapp | Select-String compose
 ```
+### Linux
+``` script
+docker inspect <container_id> | grep compose
+```
+
 ### Result
                 
 "com.docker.compose.config-hash":
